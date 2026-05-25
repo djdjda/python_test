@@ -66,3 +66,20 @@ for item in data["data"]["results"]:
     status = fields.get("130")
 print(response.text)
 print(data)"""
+
+
+
+#没有登陆时，payload中uid为空，登陆后uid为用户id
+""" payload = {
+    "preParams": "ignoreSignUpPosition=true&openBrowserQs=false",
+    "pageSize": None,
+    "pageId": 1243720,
+    "uid": "",
+    "classifies": [],
+    "isMobile": True,
+    "page": 1,
+    "vc3": "",
+    "websiteId": 631582,
+    "wfwfid": 44165,
+    "_d": "",
+}"""
